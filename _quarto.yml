@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: "Trevor Hammond"
+  site-url: https://trevorahammond.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - projects.qmd
+      - about.qmd
+      - resume.qmd
+    right:
+      - icon: github
+        href: https://github.com/trevorahammond
+      - icon: linkedin
+        href: https://linkedin.com/in/TrevorAHammond
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

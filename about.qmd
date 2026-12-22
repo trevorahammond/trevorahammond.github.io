@@ -1,0 +1,12 @@
+---
+title: About Me
+---
+
+I am studying Data Science at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper.
+
+My interests include player development, scouting, tactical analysis and using data to support competitive decisions. My research and internship experience includes statistical analysis, visualization and data management in Michigan and Vienna, Austria.
+
+## Technical skills
+R, Python, SQL, C++, Tableau, Excel, Git/GitHub and BigQuery.
+
+[LinkedIn](https://linkedin.com/in/TrevorAHammond) · [GitHub](https://github.com/trevorahammond)

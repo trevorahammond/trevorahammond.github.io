@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "pitcher.html",
+    "href": "pitcher.html",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "",
+    "text": "This project investigates how a pitcher’s repertoire, count-dependent pitch selection, swing outcomes and pitch location can inform scouting decisions. I focus on an anonymized pitcher across two games using pitch-level assessment data. The data provenance has not been independently verified; the findings should not be interpreted as evaluations of an identified professional player."
+  },
+  {
+    "objectID": "pitcher.html#overview",
+    "href": "pitcher.html#overview",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "",
+    "text": "This project investigates how a pitcher’s repertoire, count-dependent pitch selection, swing outcomes and pitch location can inform scouting decisions. I focus on an anonymized pitcher across two games using pitch-level assessment data. The data provenance has not been independently verified; the findings should not be interpreted as evaluations of an identified professional player."
+  },
+  {
+    "objectID": "pitcher.html#methodology",
+    "href": "pitcher.html#methodology",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Methodology",
+    "text": "Methodology\nI used R, dplyr and ggplot2 to group pitches by count, pitch type and batter handedness, calculate strike and swing metrics, and visualize recorded balls in play. The sample contains 198 pitches for Pitcher 1 across five pitch types. The original count classification treats full counts as even. Whiff and chase rates are estimates based on recorded pitch-call categories; foul rate uses all pitches as its denominator. The approximate strike zone uses a horizontal boundary of ±0.83 feet and average recorded vertical boundaries for the contact plot."
+  },
+  {
+    "objectID": "pitcher.html#pitch-selection-by-count",
+    "href": "pitcher.html#pitch-selection-by-count",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Pitch selection by count",
+    "text": "Pitch selection by count\n\nThe four-seam fastball is the most frequently used pitch in each count category, but its usage declines when the pitcher is ahead. Changeup and curveball usage increases in favorable counts.\nScouting implication: Investigate whether these count-dependent tendencies are predictable and whether alternative pitch mixes improve outcomes in comparable situations."
+  },
+  {
+    "objectID": "pitcher.html#called-and-swinging-strike-rates",
+    "href": "pitcher.html#called-and-swinging-strike-rates",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Called and swinging strike rates",
+    "text": "Called and swinging strike rates\n\nThe slider leads the repertoire in called-plus-swinging strike rate (34.38%, 32 pitches), followed by the curveball (25.93%, 27 pitches). The cutter has the lowest observed rate (4.55%, 22 pitches). CSW is calculated as called strikes plus recorded swinging strikes divided by total pitches.\nScouting implication: Evaluate the slider as a potential strike-generating offering and review the cutter’s intended role before recommending usage changes."
+  },
+  {
+    "objectID": "pitcher.html#swing-outcomes-by-batter-handedness",
+    "href": "pitcher.html#swing-outcomes-by-batter-handedness",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Swing outcomes by batter handedness",
+    "text": "Swing outcomes by batter handedness\n\nAgainst right-handed batters, the slider recorded an estimated 50% whiff rate and 42.1% chase rate. The cutter was observed only against left-handed batters. Missing rates indicate unavailable observations or denominators, not zero effectiveness.\nScouting implication: Examine platoon-specific pitch selection with a larger sample and report denominators alongside rates before drawing conclusions."
+  },
+  {
+    "objectID": "pitcher.html#contact-outcomes-by-pitch-location",
+    "href": "pitcher.html#contact-outcomes-by-pitch-location",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Contact outcomes by pitch location",
+    "text": "Contact outcomes by pitch location\n\nThree of five recorded balls in play against the slider were hits, all toward the positive horizontal side of the plotted zone. The fastball allowed two hits across 11 recorded balls in play. Across the repertoire, only 31 balls in play were available for this analysis.\nScouting implication: Review slider location and sequencing to investigate why a pitch with strong strike production also allowed hits on contact."
+  },
+  {
+    "objectID": "pitcher.html#conclusions-and-limitations",
+    "href": "pitcher.html#conclusions-and-limitations",
+    "title": "Pitch-Level Performance Analysis",
+    "section": "Conclusions and limitations",
+    "text": "Conclusions and limitations\nPitch effectiveness is multidimensional: strike generation, contact outcomes, location and game situation should be evaluated together. These descriptive results are exploratory, based on two games, small pitch-specific samples and estimated swing classifications. They do not establish causal effects or stable player talent. Further evaluation should incorporate larger samples, count and handedness controls, and contact-quality measures when available.\nBack to projects"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Trevor Hammond",
+    "section": "",
+    "text": "DATA SCIENCE · SPORTS ANALYTICSUniversity of Michigan data science student and former collegiate goalkeeper. I am interested in applying analytics to player evaluation, tactical performance, and competitive decision-making.Explore projects View resume"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Trevor Hammond",
+    "section": "Selected work",
+    "text": "Selected work\n\n\nSOCCER · PLAYER TRACKING\n\nOff-ball movement in soccer\nCollaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.\n\n\n\nBASEBALL · R\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nPitch selection, strike production, batter handedness and contact outcomes.\nProject overview"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "University of Michigan — BS Data Science, expected May 2027\nBates College — Undergraduate studies in Mathematics, 2023–2025"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "",
+    "text": "University of Michigan — BS Data Science, expected May 2027\nBates College — Undergraduate studies in Mathematics, 2023–2025"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nMichigan Sports Analytics Society — U.S. Soccer analytics project\nBates College Men’s Varsity Soccer — Starting goalkeeper\nIndependent MLB ABS Challenge Impact Analysis\nGrAT Center for Appropriate Technology — Research and Data Analytics Intern\nUniversity of Michigan UROP — Undergraduate Research Intern\n\nContact me on LinkedIn for my full resume."
+  },
+  {
+    "objectID": "abs.html",
+    "href": "abs.html",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "",
+    "text": "Edgar Quero won 34 of 68 challenges in my win probability sample. Tyler Stephenson won 62 of 82. Yet Quero’s challenges added up to 104.0 percentage points of estimated win probability, slightly more than Stephenson’s 100.8. What explains the difference?\nI analyzed 6,060 Automated Ball-Strike (ABS) challenges across 1,428 games. I wanted to measure how much each call mattered to the challenging team, including the effect of the count, runners, outs, inning and score.\nView source code on GitHub"
+  },
+  {
+    "objectID": "abs.html#which-side-gained-more",
+    "href": "abs.html#which-side-gained-more",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "Which side gained more?",
+    "text": "Which side gained more?\nAcross all challenges, umpires’ calls were overturned 3,225 times (53.2%). For comparisons involving win probability, I used the same set of 5,522 attempts throughout, including upheld calls. Each came with a pre-pitch score margin of five runs or fewer.\nIn that sample, the defense won 58.5% of its challenges and the offense won 48.0%. Successful offensive challenges carried a slightly larger average payoff, 1.97 percentage points versus 1.86. The defense won often enough to come out ahead per attempt, 1.09 versus 0.95."
+  },
+  {
+    "objectID": "abs.html#how-i-measured-impact",
+    "href": "abs.html#how-i-measured-impact",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "How I measured impact",
+    "text": "How I measured impact\nFor each pitch, I compared the game state implied by the original call with the state after review. I used Baseball Savant win probabilities from the challenging team’s perspective for both outcomes. I call the difference the ABS Impact Score (AIS).\n\\[\n\\mathrm{AIS}=100\\left(WP_{\\text{reviewed call}}-WP_{\\text{original call}}\\right)\n\\]\nA change from 48% to 51% earns 3 AIS points. An upheld call earns zero immediate points. Across eligible attempts, the average was 1.02 points. Total AIS sums those changes across pitches. It does not measure actual games won.\n\n\n\n\n\n\nNoteHow I reconstructed and checked the data\n\n\n\n\n\nI used R and MLB StatsAPI game feeds to reconstruct each situation immediately before the challenged pitch. My initial extraction relied on runners listed in the plate appearance’s movement records. That approach missed runners who stayed put and could place a runner on a base they had already left.\nI started with the previous plate appearance’s ending bases within the same half-inning, then replayed earlier events in order. For example, Geraldo Perdomo advanced from first to second on a wild pitch before a challenge during Corbin Carroll’s plate appearance. The original extraction still had him on first.\nThe reconstruction changed occupied bases on 2,056 of 6,060 pitches and the score on 12. I matched eight changed pitch IDs using game context and review details, then checked all 76 initially unresolved cases against a separate replay of the same feed records.\nI modeled walks, forced runs, strikeouts and inning changes under each call. I grouped extra innings as inning 10 for the lookup. I expanded the win probability table to cover all eligible attempts and excluded 538 challenges outside the score range from both sides of the AIS comparison. I used all challenges for overall success rates."
+  },
+  {
+    "objectID": "abs.html#when-does-a-call-matter-most",
+    "href": "abs.html#when-does-a-call-matter-most",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "When does a call matter most?",
+    "text": "When does a call matter most?\nOn a full count, an overturn can turn a strikeout into a walk. On the first pitch, the same reversal changes an 0–1 count to 1–0. The full-count challenges in this sample averaged 2.75 points on defense and 2.25 on offense, compared with 0.51 and 0.46 on the first pitch.\n\nImpact by countSuccess by countPlate appearance outcomes\n\n\n\n\n\n\nThe success-rate chart includes all recorded attempts. The impact chart uses the narrower win probability sample.\n\n\n\nWith three balls or two strikes before the pitch, average impact more than doubled on both sides compared with other counts.\n\n\n\nThe score mattered most late in games. In the ninth inning, a challenge in a tied or one-run game averaged about 2.0 points, compared with about 0.2 when the margin was four or five runs."
+  },
+  {
+    "objectID": "abs.html#comparing-players-and-teams",
+    "href": "abs.html#comparing-players-and-teams",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "Comparing players and teams",
+    "text": "Comparing players and teams\nQuero averaged 1.53 AIS per attempt to Stephenson’s 1.23. The difference becomes clearer when we look at their successful challenges. Dividing total AIS by reversals gives about 3.06 points per success for Quero and 1.63 for Stephenson. Quero’s fewer reversals carried substantially more weight on average.\n\nAccuracy and impactTotal impactPer attemptTeams\n\n\n\nThe scatterplot separates each player’s offensive and defensive challenges. The player rankings combine both sides.\n\n\n\nShea Langeliers led with 107.7 total AIS across 73 eligible challenges. Total impact reflects how often a player challenged as well as the value of the outcomes.\n\n\n\nAmong players with at least 20 eligible attempts, Sandy León led at 1.92 points per attempt. His 21 attempts put him just above the cutoff, so a few high-impact calls could materially change his ranking.\n\n\n\nCincinnati led all 30 teams in total impact (283.6) and average impact (1.37 over 207 eligible attempts). Minnesota ranked second in total impact with 263.4 across 246 attempts."
+  },
+  {
+    "objectID": "abs.html#a-successful-challenge-with-negative-ais",
+    "href": "abs.html#a-successful-challenge-with-negative-ais",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "A successful challenge with negative AIS",
+    "text": "A successful challenge with negative AIS\nIn the bottom of the 10th, Miami’s Esteury Ruiz challenged a called strike with the game tied, one out and a runner on third. The reversal awarded him a walk. This was the only negative AIS in the sample.\n\n\n\n\n\n\n\n\n\n\nOutcome\nCount\nRunners\nExpected runs\nMiami win probability\n\n\n\n\nOriginal strike\n3–2\nThird\n0.948\n83.3%\n\n\nWalk after review\n0–0, next hitter\nFirst and third\n1.176\n82.4%\n\n\n\nExpected runs rose by 0.228, while estimated win probability fell by 0.9 percentage points. Miami needed only one run to win, and the walk created a force double-play opportunity. That is one plausible explanation. The estimates alone cannot establish the cause or rule out model uncertainty. I retained the signed result."
+  },
+  {
+    "objectID": "abs.html#what-i-would-take-to-a-video-session",
+    "href": "abs.html#what-i-would-take-to-a-video-session",
+    "title": "MLB ABS Challenge Impact Analysis",
+    "section": "What I would take to a video session",
+    "text": "What I would take to a video session\nI would start with full-count pitches near the zone boundary in close games. For each challenged pitch, I’d pull a similar pitch the player let go and ask what the player saw differently.\n\nChallenged pitchesOverturn rates\n\n\n\n\n\n\n\n\n\nThese plots show pitches players chose to challenge. The location bins use measured pitch height without adjusting for each hitter’s zone. Blank cells in the heatmap have fewer than ten attempts.\nEvaluating whether to challenge requires unchallenged pitches, an estimate of the chance of reversal and the future value of keeping a challenge available. AIS measures the immediate impact of observed decisions. Player rankings also reflect the opportunities each player encountered.\nBack to projects"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "SOCCER · PLAYER TRACKING\n\nOff-ball movement in soccer\nCollaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.\n\n\n\nBASEBALL · R\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nPitch selection, strike production, batter handedness and contact outcomes.\nProject overview"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am studying Data Science at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper.\nMy interests include player development, scouting, tactical analysis and using data to support competitive decisions. My research and internship experience includes statistical analysis, visualization and data management in Michigan and Vienna, Austria."
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical skills",
+    "text": "Technical skills\nR, Python, SQL, C++, Tableau, Excel, Git/GitHub and BigQuery.\nLinkedIn · GitHub"
+  }
+]

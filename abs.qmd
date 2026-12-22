@@ -1,0 +1,130 @@
+---
+title: "MLB ABS Challenge Impact Analysis"
+subtitle: "How much is an overturned call worth?"
+toc: true
+toc-depth: 2
+lightbox: true
+---
+
+Edgar Quero won 34 of 68 challenges in my win probability sample. Tyler Stephenson won 62 of 82. Yet Quero’s challenges added up to **104.0 percentage points of estimated win probability**, slightly more than Stephenson’s **100.8**. What explains the difference?
+
+I analyzed **6,060 Automated Ball-Strike (ABS) challenges across 1,428 games**. I wanted to measure how much each call mattered to the challenging team, including the effect of the count, runners, outs, inning and score.
+
+[View source code on GitHub](https://github.com/trevorahammond/mlb-abs-analytics){.btn .btn-outline-primary}
+
+## Which side gained more?
+
+Across all challenges, umpires’ calls were overturned 3,225 times (53.2%). For comparisons involving win probability, I used the same set of **5,522 attempts** throughout, including upheld calls. Each came with a pre-pitch score margin of five runs or fewer.
+
+In that sample, the defense won **58.5%** of its challenges and the offense won **48.0%**. Successful offensive challenges carried a slightly larger average payoff, 1.97 percentage points versus 1.86. The defense won often enough to come out ahead per attempt, **1.09 versus 0.95**.
+
+![](images/abs/01_offense_defense.png){fig-alt="Defensive challenges succeeded more often and averaged 1.09 points per attempt. Offensive reversals averaged 1.97 points per success." width="100%"}
+
+## How I measured impact
+
+For each pitch, I compared the game state implied by the original call with the state after review. I used Baseball Savant win probabilities from the challenging team’s perspective for both outcomes. I call the difference the **ABS Impact Score (AIS)**.
+
+$$
+\mathrm{AIS}=100\left(WP_{\text{reviewed call}}-WP_{\text{original call}}\right)
+$$
+
+A change from 48% to 51% earns 3 AIS points. An upheld call earns zero immediate points. Across eligible attempts, the average was **1.02 points**. Total AIS sums those changes across pitches. It does not measure actual games won.
+
+::: {.callout-note collapse="true"}
+## How I reconstructed and checked the data
+
+I used R and MLB StatsAPI game feeds to reconstruct each situation immediately before the challenged pitch. My initial extraction relied on runners listed in the plate appearance’s movement records. That approach missed runners who stayed put and could place a runner on a base they had already left.
+
+I started with the previous plate appearance’s ending bases within the same half-inning, then replayed earlier events in order. For example, Geraldo Perdomo advanced from first to second on a wild pitch before a challenge during Corbin Carroll’s plate appearance. The original extraction still had him on first.
+
+The reconstruction changed occupied bases on **2,056 of 6,060 pitches** and the score on 12. I matched eight changed pitch IDs using game context and review details, then checked all 76 initially unresolved cases against a separate replay of the same feed records.
+
+I modeled walks, forced runs, strikeouts and inning changes under each call. I grouped extra innings as inning 10 for the lookup. I expanded the win probability table to cover all eligible attempts and excluded 538 challenges outside the score range from both sides of the AIS comparison. I used all challenges for overall success rates.
+:::
+
+## When does a call matter most?
+
+On a full count, an overturn can turn a strikeout into a walk. On the first pitch, the same reversal changes an 0–1 count to 1–0. The full-count challenges in this sample averaged **2.75 points on defense and 2.25 on offense**, compared with 0.51 and 0.46 on the first pitch.
+
+::: {.panel-tabset}
+### Impact by count
+
+![](images/abs/06_count_impact.png){fig-alt="Both sides averaged their highest AIS on full counts, with 238 defensive and 283 offensive attempts." width="100%"}
+
+### Success by count
+
+![](images/abs/05_count_success.png){fig-alt="Full-count challenges succeeded less often than first-pitch challenges on both sides." width="100%"}
+
+The success-rate chart includes all recorded attempts. The impact chart uses the narrower win probability sample.
+
+### Plate appearance outcomes
+
+![](images/abs/10_terminal_impact.png){fig-alt="With three balls or two strikes, average impact was 1.73 on defense and 1.45 on offense, more than twice the averages at other counts." width="100%"}
+
+With three balls or two strikes before the pitch, average impact more than doubled on both sides compared with other counts.
+:::
+
+The score mattered most late in games. In the ninth inning, a challenge in a tied or one-run game averaged about **2.0 points**, compared with about **0.2** when the margin was four or five runs.
+
+![](images/abs/11_inning_impact.png){fig-alt="In close games, average challenge impact rose from roughly one point in the first inning to two in the ninth. Groups below 20 attempts are omitted." width="100%"}
+
+## Comparing players and teams
+
+Quero averaged **1.53 AIS per attempt** to Stephenson’s **1.23**. The difference becomes clearer when we look at their successful challenges. Dividing total AIS by reversals gives about **3.06 points per success for Quero** and **1.63 for Stephenson**. Quero’s fewer reversals carried substantially more weight on average.
+
+::: {.panel-tabset}
+### Accuracy and impact
+
+![](images/abs/04_player_accuracy_impact.png){fig-alt="Success rate versus average AIS for player and side combinations with at least 20 eligible attempts. Players with similar accuracy show different average impact." width="100%"}
+
+The scatterplot separates each player’s offensive and defensive challenges. The player rankings combine both sides.
+
+### Total impact
+
+![](images/abs/02_player_total_ais.png){fig-alt="Shea Langeliers led with 107.7 total AIS, followed by Edgar Quero with 104.0 and Hunter Goodman with 102.1." width="100%"}
+
+Shea Langeliers led with **107.7 total AIS across 73 eligible challenges**. Total impact reflects how often a player challenged as well as the value of the outcomes.
+
+### Per attempt
+
+![](images/abs/03_player_average_ais.png){fig-alt="Sandy León averaged 1.92, Jose Altuve 1.81 and Carson Kelly 1.80 points per eligible attempt." width="100%"}
+
+Among players with at least 20 eligible attempts, Sandy León led at **1.92 points per attempt**. His 21 attempts put him just above the cutoff, so a few high-impact calls could materially change his ranking.
+
+### Teams
+
+![](images/abs/09_team_impact.png){fig-alt="Cincinnati led the team rankings with 283.6 total AIS, followed by Minnesota at 263.4." width="100%"}
+
+Cincinnati led all 30 teams in total impact (**283.6**) and average impact (**1.37** over 207 eligible attempts). Minnesota ranked second in total impact with 263.4 across 246 attempts.
+:::
+
+## A successful challenge with negative AIS
+
+In the bottom of the 10th, Miami’s Esteury Ruiz challenged a called strike with the game tied, one out and a runner on third. The reversal awarded him a walk. This was the only negative AIS in the sample.
+
+| Outcome | Count | Runners | Expected runs | Miami win probability |
+|:--|:--|:--|--:|--:|
+| Original strike | 3–2 | Third | 0.948 | 83.3% |
+| Walk after review | 0–0, next hitter | First and third | 1.176 | 82.4% |
+
+Expected runs rose by 0.228, while estimated win probability fell by **0.9 percentage points**. Miami needed only one run to win, and the walk created a force double-play opportunity. That is one plausible explanation. The estimates alone cannot establish the cause or rule out model uncertainty. I retained the signed result.
+
+## What I would take to a video session
+
+I would start with full-count pitches near the zone boundary in close games. For each challenged pitch, I’d pull a similar pitch the player let go and ask what the player saw differently.
+
+::: {.panel-tabset}
+### Challenged pitches
+
+![](images/abs/07_pitch_locations.png){fig-alt="Offensive and defensive challenges cluster near the edges of the apparent strike zone." width="100%"}
+
+### Overturn rates
+
+![](images/abs/08_location_success.png){fig-alt="Overturn rates by location for offense and defense. Cells with fewer than ten challenges are omitted." width="100%"}
+:::
+
+These plots show pitches players chose to challenge. The location bins use measured pitch height without adjusting for each hitter’s zone. Blank cells in the heatmap have fewer than ten attempts.
+
+Evaluating whether to challenge requires unchallenged pitches, an estimate of the chance of reversal and the future value of keeping a challenge available. AIS measures the immediate impact of observed decisions. Player rankings also reflect the opportunities each player encountered.
+
+[Back to projects](projects.qmd)

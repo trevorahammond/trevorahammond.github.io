@@ -1,0 +1,10 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+.Renviron
+private/
+
+/.quarto/
+**/*.quarto_ipynb

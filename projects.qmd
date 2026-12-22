@@ -1,0 +1,31 @@
+---
+title: Projects
+---
+
+::: {.project-grid}
+::: {.project-card}
+[SOCCER · PLAYER TRACKING]{.eyebrow}
+
+### Off-ball movement in soccer
+
+Collaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.
+:::
+::: {.project-card}
+[BASEBALL · R]{.eyebrow}
+
+### MLB ABS Challenge Impact Analysis
+
+Developing a metric to quantify the strategic impact of overturned ball-strike calls.
+
+[Project overview](abs.qmd)
+:::
+::: {.project-card}
+[BASEBALL · SCOUTING]{.eyebrow}
+
+### Pitch-Level Performance Analysis
+
+Pitch selection, strike production, batter handedness and contact outcomes.
+
+[Project overview](pitcher.qmd)
+:::
+:::

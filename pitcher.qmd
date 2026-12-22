@@ -1,0 +1,53 @@
+---
+title: "Pitch-Level Performance Analysis"
+subtitle: "Baseball analytics | R | Player evaluation and scouting"
+toc: true
+toc-depth: 2
+toc-location: right
+---
+
+## Overview
+
+This project investigates how a pitcher's repertoire, count-dependent pitch selection, swing outcomes and pitch location can inform scouting decisions. I focus on an anonymized pitcher across two games using pitch-level assessment data. The data provenance has not been independently verified; the findings should not be interpreted as evaluations of an identified professional player.
+
+## Methodology
+
+I used R, dplyr and ggplot2 to group pitches by count, pitch type and batter handedness, calculate strike and swing metrics, and visualize recorded balls in play. The sample contains 198 pitches for Pitcher 1 across five pitch types. The original count classification treats full counts as even. Whiff and chase rates are estimates based on recorded pitch-call categories; foul rate uses all pitches as its denominator. The approximate strike zone uses a horizontal boundary of ±0.83 feet and average recorded vertical boundaries for the contact plot.
+
+## Pitch selection by count
+
+![](images/pitcher/pitch-selection.png){width=100%}
+
+The four-seam fastball is the most frequently used pitch in each count category, but its usage declines when the pitcher is ahead. Changeup and curveball usage increases in favorable counts.
+
+**Scouting implication:** Investigate whether these count-dependent tendencies are predictable and whether alternative pitch mixes improve outcomes in comparable situations.
+
+## Called and swinging strike rates
+
+![](images/pitcher/pitch-csw.png){width=100%}
+
+The slider leads the repertoire in called-plus-swinging strike rate (34.38%, 32 pitches), followed by the curveball (25.93%, 27 pitches). The cutter has the lowest observed rate (4.55%, 22 pitches). CSW is calculated as called strikes plus recorded swinging strikes divided by total pitches.
+
+**Scouting implication:** Evaluate the slider as a potential strike-generating offering and review the cutter's intended role before recommending usage changes.
+
+## Swing outcomes by batter handedness
+
+![](images/pitcher/pitch-handedness.png){width=100%}
+
+Against right-handed batters, the slider recorded an estimated 50% whiff rate and 42.1% chase rate. The cutter was observed only against left-handed batters. Missing rates indicate unavailable observations or denominators, not zero effectiveness.
+
+**Scouting implication:** Examine platoon-specific pitch selection with a larger sample and report denominators alongside rates before drawing conclusions.
+
+## Contact outcomes by pitch location
+
+![](images/pitcher/pitch-contact.png){width=100%}
+
+Three of five recorded balls in play against the slider were hits, all toward the positive horizontal side of the plotted zone. The fastball allowed two hits across 11 recorded balls in play. Across the repertoire, only 31 balls in play were available for this analysis.
+
+**Scouting implication:** Review slider location and sequencing to investigate why a pitch with strong strike production also allowed hits on contact.
+
+## Conclusions and limitations
+
+Pitch effectiveness is multidimensional: strike generation, contact outcomes, location and game situation should be evaluated together. These descriptive results are exploratory, based on two games, small pitch-specific samples and estimated swing classifications. They do not establish causal effects or stable player talent. Further evaluation should incorporate larger samples, count and handedness controls, and contact-quality measures when available.
+
+[Back to projects](projects.qmd)
