@@ -24,7 +24,7 @@ Developed a metric to quantify the strategic impact of overturned ball-strike ca
 
 ### Pitch-Level Performance Analysis
 
-Pitch selection, strike production, batter handedness and contact outcomes.
+Evaluated pitch selection, strike production, effectiveness against left- and right-handed hitters, and result on balls in play.
 
 [Project overview](pitcher.qmd)
 :::
