@@ -1,0 +1,39 @@
+---
+title: "Housing Tenure and Pollinator Garden Adoption"
+subtitle: "University of Michigan | Undergraduate Research Opportunity Program"
+toc: false
+resources:
+  - files/UROP-Poster.pdf
+---
+
+This collaborative research examines how housing tenure relates to yard stewardship and willingness to adopt pollinator gardens.
+
+The research was presented at the University of Michigan UROP Research Symposium.
+
+## Research Poster
+
+```{=html}
+<div style="margin-bottom: 1.5rem;">
+  <a class="btn btn-primary"
+     href="files/UROP-Poster.pdf"
+     target="_blank"
+     rel="noopener">
+    View Full Poster
+  </a>
+  <a class="btn btn-outline-primary"
+     href="files/UROP-Poster.pdf"
+     download>
+    Download Poster (PDF)
+  </a>
+</div>
+
+<iframe
+  src="files/UROP-Poster.pdf#view=FitH"
+  title="UROP Research Poster"
+  width="100%"
+  height="750"
+  style="border: 1px solid #d8dee6; border-radius: 6px;">
+</iframe>
+```
+
+[Back to research](research.qmd)

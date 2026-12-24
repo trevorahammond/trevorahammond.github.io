@@ -1,0 +1,27 @@
+---
+title: "Research"
+---
+
+My research experience extends beyond sports, with projects exploring environmental sustainability and the relationship between housing and biodiversity.
+
+::::: {.project-grid style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));"}
+::: project-card
+[UNIVERSITY OF MICHIGAN · UROP]{.eyebrow}
+
+### Housing Tenure and Pollinator Garden Adoption
+
+Collaborative research with PhD students and professors, examining the relationship between housing tenure, yard stewardship, and willingness to adopt pollinator gardens.
+
+Conducted statistical analysis in R and presented findings at the University of Michigan UROP Research Symposium.
+
+[Research overview and poster](urop.qmd)
+:::
+
+::: project-card
+[VIENNA, AUSTRIA · GrAT]{.eyebrow}
+
+### Sustainability Research and Data Analytics
+
+During my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework foucused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework.
+:::
+:::::

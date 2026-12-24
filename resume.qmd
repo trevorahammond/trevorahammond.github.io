@@ -1,17 +1,32 @@
 ---
-title: Resume
+title: "Resume"
+toc: false
+resources:
+  - files/Trevor_Hammond_Resume.pdf
 ---
 
-## Education
-**University of Michigan** — BS Data Science, expected May 2027
+```{=html}
+<div style="margin-bottom: 1.5rem;">
+  <a class="btn btn-primary"
+     href="files/Trevor_Hammond_Resume.pdf"
+     download>
+    Download Resume (PDF)
+  </a>
+  <a class="btn btn-outline-primary"
+     href="files/Trevor_Hammond_Resume.pdf"
+     target="_blank"
+     rel="noopener">
+    Open in New Tab
+  </a>
+</div>
 
-**Bates College** — Undergraduate studies in Mathematics, 2023–2025
+<iframe
+  src="files/Trevor_Hammond_Resume.pdf#view=FitH"
+  title="Trevor Hammond Resume"
+  width="100%"
+  height="1050"
+  style="border: 1px solid #d8dee6; border-radius: 6px;">
+</iframe>
+```
 
-## Experience
-- Michigan Sports Analytics Society — U.S. Soccer analytics project
-- Bates College Men's Varsity Soccer — Starting goalkeeper
-- Independent MLB ABS Challenge Impact Analysis
-- GrAT Center for Appropriate Technology — Research and Data Analytics Intern
-- University of Michigan UROP — Undergraduate Research Intern
-
-[Contact me on LinkedIn](https://linkedin.com/in/TrevorAHammond) for my full resume.
+If the preview does not display, use the download button above.

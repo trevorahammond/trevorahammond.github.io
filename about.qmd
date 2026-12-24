@@ -2,9 +2,7 @@
 title: About Me
 ---
 
-I am studying Data Science at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper.
-
-My interests include player development, scouting, tactical analysis and using data to support competitive decisions. My research and internship experience includes statistical analysis, visualization and data management in Michigan and Vienna, Austria.
+I am a Data Science student at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper. My experience in sports analytics includes an ongoing U.S. Soccer project, an independent analysis of over 6,000 MLB ABS challenges, and a pitcher performance and scouting analysis. I am passionate about competing and am looking for opportunities to work alongside coaches and players, using data to improve performance and help teams win.
 
 ## Technical skills
 R, Python, SQL, C++, Tableau, Excel, Git/GitHub and BigQuery.

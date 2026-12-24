@@ -60,35 +60,35 @@
     "href": "index.html",
     "title": "Trevor Hammond",
     "section": "",
-    "text": "DATA SCIENCE · SPORTS ANALYTICSUniversity of Michigan data science student and former collegiate goalkeeper. I am interested in applying analytics to player evaluation, tactical performance, and competitive decision-making.Explore projects View resume"
+    "text": "DATA SCIENCE · SPORTS ANALYTICSUniversity of Michigan data science student and former collegiate goalkeeper. I am passionate about using analytics to evaluate players, inform tactical decisions, and identify competitive advantages that help teams win.Explore projects View resume"
   },
   {
     "objectID": "index.html#selected-work",
     "href": "index.html#selected-work",
     "title": "Trevor Hammond",
     "section": "Selected work",
-    "text": "Selected work\n\n\nSOCCER · PLAYER TRACKING\n\nOff-ball movement in soccer\nCollaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.\n\n\n\nBASEBALL · R\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nPitch selection, strike production, batter handedness and contact outcomes.\nProject overview"
+    "text": "Selected work\n\n\nSOCCER · PLAYER TRACKING\n\nEvaluation of Off-ball Movement in Soccer\nOngoing collaborative project with U.S. Soccer. No project results published.\n\n\n\nBASEBALL · GAME STRATEGY\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nEvaluating a pitchers performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and quality of contact allowed.\nProject overview"
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
+    "objectID": "urop.html",
+    "href": "urop.html",
+    "title": "Housing Tenure and Pollinator Garden Adoption",
     "section": "",
-    "text": "University of Michigan — BS Data Science, expected May 2027\nBates College — Undergraduate studies in Mathematics, 2023–2025"
+    "text": "This collaborative research examines how housing tenure relates to yard stewardship and willingness to adopt pollinator gardens.\nThe research was presented at the University of Michigan UROP Research Symposium."
   },
   {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
+    "objectID": "urop.html#research-poster",
+    "href": "urop.html#research-poster",
+    "title": "Housing Tenure and Pollinator Garden Adoption",
+    "section": "Research Poster",
+    "text": "Research Poster\n\n  \n    View Full Poster\n  \n  \n    Download Poster (PDF)\n  \n\n\n\n\nBack to research"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "University of Michigan — BS Data Science, expected May 2027\nBates College — Undergraduate studies in Mathematics, 2023–2025"
-  },
-  {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "Experience",
-    "text": "Experience\n\nMichigan Sports Analytics Society — U.S. Soccer analytics project\nBates College Men’s Varsity Soccer — Starting goalkeeper\nIndependent MLB ABS Challenge Impact Analysis\nGrAT Center for Appropriate Technology — Research and Data Analytics Intern\nUniversity of Michigan UROP — Undergraduate Research Intern\n\nContact me on LinkedIn for my full resume."
+    "text": "My research experience extends beyond sports, with projects exploring environmental sustainability and the relationship between housing and biodiversity.\n\n\nUNIVERSITY OF MICHIGAN · UROP\n\nHousing Tenure and Pollinator Garden Adoption\nCollaborative research with PhD students and professors, examining the relationship between housing tenure, yard stewardship, and willingness to adopt pollinator gardens.\nConducted statistical analysis in R and presented findings at the University of Michigan UROP Research Symposium.\nResearch overview and poster\n\n\n\nVIENNA, AUSTRIA · GrAT\n\nSustainability Research and Data Analytics\nDuring my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework foucused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework."
   },
   {
     "objectID": "abs.html",
@@ -140,6 +140,13 @@
     "text": "What I would take to a video session\nI would start with full-count pitches near the zone boundary in close games. For each challenged pitch, I’d pull a similar pitch the player let go and ask what the player saw differently.\n\nChallenged pitchesOverturn rates\n\n\n\n\n\n\n\n\n\nThese plots show pitches players chose to challenge. The location bins use measured pitch height without adjusting for each hitter’s zone. Blank cells in the heatmap have fewer than ten attempts.\nEvaluating whether to challenge requires unchallenged pitches, an estimate of the chance of reversal and the future value of keeping a challenge available. AIS measures the immediate impact of observed decisions. Player rankings also reflect the opportunities each player encountered.\nBack to projects"
   },
   {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download Resume (PDF)\n  \n  \n    Open in New Tab\n  \n\n\n\n\nIf the preview does not display, use the download button above."
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
@@ -151,7 +158,7 @@
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "I am studying Data Science at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper.\nMy interests include player development, scouting, tactical analysis and using data to support competitive decisions. My research and internship experience includes statistical analysis, visualization and data management in Michigan and Vienna, Austria."
+    "text": "I am a Data Science student at the University of Michigan, with an expected graduation date of May 2027. Before transferring, I studied mathematics at Bates College and competed in NCAA Division III varsity soccer as a goalkeeper. My experience in sports analytics includes an ongoing U.S. Soccer project, an independent analysis of over 6,000 MLB ABS challenges, and a pitcher performance and scouting analysis. I am passionate about competing and am looking for opportunities to work alongside coaches and players, using data to improve performance and help teams win."
   },
   {
     "objectID": "about.html#technical-skills",

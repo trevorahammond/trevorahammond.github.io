@@ -4,7 +4,7 @@ title: "Trevor Hammond"
 
 ```{=html}
 <div class="portfolio-hero">
-<div><p class="eyebrow">DATA SCIENCE · SPORTS ANALYTICS</p><h1>Trevor Hammond</h1><p>University of Michigan data science student and former collegiate goalkeeper. I am interested in applying analytics to player evaluation, tactical performance, and competitive decision-making.</p><p><a class="btn btn-primary" href="projects.html">Explore projects</a> <a class="btn btn-outline-primary" href="resume.html">View resume</a></p></div>
+<div><p class="eyebrow">DATA SCIENCE · SPORTS ANALYTICS</p><h1>Trevor Hammond</h1><p>University of Michigan data science student and former collegiate goalkeeper. I am passionate about using analytics to evaluate players, inform tactical decisions, and identify competitive advantages that help teams win.</p><p><a class="btn btn-primary" href="projects.html">Explore projects</a> <a class="btn btn-outline-primary" href="resume.html">View resume</a></p></div>
 <div><img src="headshot.webp" alt="Professional portrait of Trevor Hammond"></div>
 </div>
 ```
@@ -15,12 +15,12 @@ title: "Trevor Hammond"
 ::: {.project-card}
 [SOCCER · PLAYER TRACKING]{.eyebrow}
 
-### Off-ball movement in soccer
+### Evaluation of Off-ball Movement in Soccer
 
-Collaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.
+Ongoing collaborative project with U.S. Soccer. No project results published.
 :::
 ::: {.project-card}
-[BASEBALL · R]{.eyebrow}
+[BASEBALL · GAME STRATEGY]{.eyebrow}
 
 ### MLB ABS Challenge Impact Analysis
 
@@ -33,7 +33,7 @@ Developing a metric to quantify the strategic impact of overturned ball-strike c
 
 ### Pitch-Level Performance Analysis
 
-Pitch selection, strike production, batter handedness and contact outcomes.
+Evaluating a pitchers performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and quality of contact allowed.
 
 [Project overview](pitcher.qmd)
 :::
