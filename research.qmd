@@ -22,6 +22,6 @@ Conducted statistical analysis in R and presented findings at the University of 
 
 ### Sustainability Research and Data Analytics
 
-During my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework foucused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework.
+During my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework focused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework.
 :::
 :::::

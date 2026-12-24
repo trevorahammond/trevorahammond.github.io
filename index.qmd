@@ -24,7 +24,7 @@ Ongoing collaborative project with U.S. Soccer. No project results published.
 
 ### MLB ABS Challenge Impact Analysis
 
-Developing a metric to quantify the strategic impact of overturned ball-strike calls.
+Developed a metric to quantify the strategic impact of overturned ball-strike calls.
 
 [Project overview](abs.qmd)
 :::
@@ -33,7 +33,7 @@ Developing a metric to quantify the strategic impact of overturned ball-strike c
 
 ### Pitch-Level Performance Analysis
 
-Evaluating a pitchers performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and quality of contact allowed.
+Evaluating a pitcher's performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and result on balls in play.
 
 [Project overview](pitcher.qmd)
 :::

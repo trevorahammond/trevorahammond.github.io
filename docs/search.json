@@ -67,7 +67,7 @@
     "href": "index.html#selected-work",
     "title": "Trevor Hammond",
     "section": "Selected work",
-    "text": "Selected work\n\n\nSOCCER · PLAYER TRACKING\n\nEvaluation of Off-ball Movement in Soccer\nOngoing collaborative project with U.S. Soccer. No project results published.\n\n\n\nBASEBALL · GAME STRATEGY\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nEvaluating a pitchers performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and quality of contact allowed.\nProject overview"
+    "text": "Selected work\n\n\nSOCCER · PLAYER TRACKING\n\nEvaluation of Off-ball Movement in Soccer\nOngoing collaborative project with U.S. Soccer. No project results published.\n\n\n\nBASEBALL · GAME STRATEGY\n\nMLB ABS Challenge Impact Analysis\nDeveloped a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nEvaluating a pitcher’s performance through pitch selection, strike production, pitch effectiveness against left- and right-handed hitters, and result on balls in play.\nProject overview"
   },
   {
     "objectID": "urop.html",
@@ -88,7 +88,7 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "My research experience extends beyond sports, with projects exploring environmental sustainability and the relationship between housing and biodiversity.\n\n\nUNIVERSITY OF MICHIGAN · UROP\n\nHousing Tenure and Pollinator Garden Adoption\nCollaborative research with PhD students and professors, examining the relationship between housing tenure, yard stewardship, and willingness to adopt pollinator gardens.\nConducted statistical analysis in R and presented findings at the University of Michigan UROP Research Symposium.\nResearch overview and poster\n\n\n\nVIENNA, AUSTRIA · GrAT\n\nSustainability Research and Data Analytics\nDuring my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework foucused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework."
+    "text": "My research experience extends beyond sports, with projects exploring environmental sustainability and the relationship between housing and biodiversity.\n\n\nUNIVERSITY OF MICHIGAN · UROP\n\nHousing Tenure and Pollinator Garden Adoption\nCollaborative research with PhD students and professors, examining the relationship between housing tenure, yard stewardship, and willingness to adopt pollinator gardens.\nConducted statistical analysis in R and presented findings at the University of Michigan UROP Research Symposium.\nResearch overview and poster\n\n\n\nVIENNA, AUSTRIA · GrAT\n\nSustainability Research and Data Analytics\nDuring my research internship in Vienna, I explored how building performance data could be used to evaluate thermal comfort, energy efficiency, and environmental impact. I contributed to the development of a framework focused on reducing household energy consumption. I also developed recommendations for how best to manage our research data and follow Open Science practices within the Horizon Europe framework."
   },
   {
     "objectID": "abs.html",
@@ -151,7 +151,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "SOCCER · PLAYER TRACKING\n\nOff-ball movement in soccer\nCollaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.\n\n\n\nBASEBALL · R\n\nMLB ABS Challenge Impact Analysis\nDeveloping a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nPitch selection, strike production, batter handedness and contact outcomes.\nProject overview"
+    "text": "SOCCER · PLAYER TRACKING\n\nOff-ball movement in soccer\nCollaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.\n\n\n\nBASEBALL · GAME STRATEGY\n\nMLB ABS Challenge Impact Analysis\nDeveloped a metric to quantify the strategic impact of overturned ball-strike calls.\nProject overview\n\n\n\nBASEBALL · SCOUTING\n\nPitch-Level Performance Analysis\nPitch selection, strike production, batter handedness and contact outcomes.\nProject overview"
   },
   {
     "objectID": "about.html",

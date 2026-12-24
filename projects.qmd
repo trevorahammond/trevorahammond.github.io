@@ -11,11 +11,11 @@ title: Projects
 Collaborative U.S. Soccer project examining attacking movement and spatial positioning. In progress; no project data published.
 :::
 ::: {.project-card}
-[BASEBALL · R]{.eyebrow}
+[BASEBALL · GAME STRATEGY]{.eyebrow}
 
 ### MLB ABS Challenge Impact Analysis
 
-Developing a metric to quantify the strategic impact of overturned ball-strike calls.
+Developed a metric to quantify the strategic impact of overturned ball-strike calls.
 
 [Project overview](abs.qmd)
 :::

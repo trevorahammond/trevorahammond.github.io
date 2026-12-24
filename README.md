@@ -1,4 +1,25 @@
-# Portfolio starter
-Open this folder in RStudio (with Quarto installed). Run `quarto preview` in Terminal. To build, run `quarto render`. Create a GitHub repository named `trevorahammond.github.io`, upload these source files and the generated docs folder, then configure Settings > Pages > Deploy from a branch > main > /docs. The website is not yet published. Quarto rendering was not tested in the creation environment.
+# Trevor Hammond | Sports Analytics Portfolio
 
-The public starter deliberately excludes the Tigers application data, code, report and results pending permission. It also excludes the original resume PDF because it contains a personal phone number. Add a public-safe PDF if desired. Other projects are summaries only until source files are reviewed. Do not upload private materials into this repository.
+I am a Data Science student at the University of Michigan and former collegiate goalkeeper interested in using analytics to evaluate players, inform tactical decisions, and help teams win.
+
+## Portfolio Website
+
+[View my portfolio](https://trevorahammond.github.io)
+
+## Selected Projects
+
+- **Evaluation of Off-ball Movement in Soccer** — Ongoing collaborative research through the Michigan Sports Analytics Society on a U.S. Soccer project.
+- **[MLB ABS Challenge Impact Analysis](https://trevorahammond.github.io/abs.html)** — Analysis of 6,060 challenges across 1,428 MLB games to quantify the competitive impact of overturned ball-strike calls.
+- **[Pitch-Level Performance Analysis](https://trevorahammond.github.io/pitcher.html)** — Evaluation of pitch selection, strike generation, hitter matchups, and results on balls in play.
+
+## Research Experience
+
+My research experience also includes undergraduate research at the University of Michigan and sustainability research at GRaT in Vienna, Austria.
+
+## Website Development
+
+Built using Quarto, Markdown, and CSS, and hosted through GitHub Pages.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/trevorahammond) | [GitHub](https://github.com/trevorahammond)
